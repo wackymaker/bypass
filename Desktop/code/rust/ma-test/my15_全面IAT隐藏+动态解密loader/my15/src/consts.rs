@@ -1,0 +1,1 @@
+pub const COMPILETIME_SEED: u32 = 210;
